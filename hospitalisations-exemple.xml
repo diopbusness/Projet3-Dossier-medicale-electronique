@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hospitalisations xmlns="http://hopital.com/soins">
+    <hospitalisation numeroAdmission="ADM-0001">
+        <numeroPatient>PAT-00000001</numeroPatient>
+        <dateAdmission>2025-10-28T08:00:00</dateAdmission>
+        <dateSortiePrevue>2025-10-30T12:00:00</dateSortiePrevue>
+        <service>Cardiologie</service>
+        <medecinResponsable>MED-00001</medecinResponsable>
+        <motifHospitalisation>Observation fièvre persistante</motifHospitalisation>
+        <notesQuotidiennes>
+            <note>Température stable</note>
+            <note>Bonne hydratation</note>
+        </notesQuotidiennes>
+    </hospitalisation>
+
+    <hospitalisation numeroAdmission="ADM-0002">
+        <numeroPatient>PAT-00000003</numeroPatient>
+        <dateAdmission>2025-10-27T14:00:00</dateAdmission>
+        <dateSortiePrevue>2025-10-29T10:00:00</dateSortiePrevue>
+        <service>Pneumologie</service>
+        <medecinResponsable>MED-00002</medecinResponsable>
+        <motifHospitalisation>Crise d asthme sévère</motifHospitalisation>
+        <notesQuotidiennes>
+            <note>Respiration surveillée toutes les 2h</note>
+        </notesQuotidiennes>
+    </hospitalisation>
+</hospitalisations>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://hopital.com/soins"
+           xmlns="http://hopital.com/soins"
+           elementFormDefault="qualified">
+
+    <xs:element name="consultations">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="consultation" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="dateHeure" type="xs:dateTime"/>
+                            <xs:element name="numeroPatient" type="xs:string"/>
+                            <xs:element name="matriculeMedecin" type="xs:string"/>
+                            <xs:element name="motif" type="xs:string"/>
+                            <xs:element name="symptomes">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="symptome" type="xs:string" maxOccurs="10"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="diagnostic" type="xs:string"/>
+                            <xs:element name="prescriptions" minOccurs="0">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="prescription" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="medicament" type="xs:string"/>
+                                                    <xs:element name="dosage" type="xs:string"/>
+                                                    <xs:element name="posologie" type="xs:string"/>
+                                                    <xs:element name="duree" type="xs:integer"/>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="prochainRdv" type="xs:date" minOccurs="0"/>
+                        </xs:sequence>
+                        <xs:attribute name="idConsultation" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<patients xmlns="http://hopital.com/patients"
+          xmlns:tm="http://hopital.com/types-medicaux">
+    <patient numeroPatient="PAT-00000001">
+        <etatCivil>
+            <nom>Diop</nom>
+            <prenom>Aïssatou</prenom>
+            <dateNaissance>1990-05-12</dateNaissance>
+            <sexe>F</sexe>
+        </etatCivil>
+        <cni>1234567890</cni>
+        <groupeSanguin>A+</groupeSanguin>
+        <contactUrgence>
+            <nom>Fatou</nom>
+            <relation>Sœur</relation>
+            <telephone>77889900</telephone>
+        </contactUrgence>
+        <allergies>
+            <allergie>Pollen</allergie>
+        </allergies>
+        <maladiesChroniques>
+            <maladie>Diabète</maladie>
+        </maladiesChroniques>
+    </patient>
+
+    <patient numeroPatient="PAT-00000002">
+        <etatCivil>
+            <nom>Fall</nom>
+            <prenom>Moussa</prenom>
+            <dateNaissance>1985-08-20</dateNaissance>
+            <sexe>M</sexe>
+        </etatCivil>
+        <cni>2233445566</cni>
+        <groupeSanguin>B-</groupeSanguin>
+        <contactUrgence>
+            <nom>Marie</nom>
+            <relation>Épouse</relation>
+            <telephone>77112233</telephone>
+        </contactUrgence>
+    </patient>
+
+    <patient numeroPatient="PAT-00000003">
+        <etatCivil>
+            <nom>Sarr</nom>
+            <prenom>Amadou</prenom>
+            <dateNaissance>2000-11-01</dateNaissance>
+            <sexe>M</sexe>
+        </etatCivil>
+        <cni>3344556677</cni>
+        <groupeSanguin>O+</groupeSanguin>
+        <contactUrgence>
+            <nom>Abdoulaye</nom>
+            <relation>Père</relation>
+            <telephone>77001122</telephone>
+        </contactUrgence>
+        <maladiesChroniques>
+            <maladie>Asthme</maladie>
+        </maladiesChroniques>
+    </patient>
+
+    <patient numeroPatient="PAT-00000004">
+        <etatCivil>
+            <nom>Ndour</nom>
+            <prenom>Khady</prenom>
+            <dateNaissance>1995-02-15</dateNaissance>
+            <sexe>F</sexe>
+        </etatCivil>
+        <cni>4455667788</cni>
+        <groupeSanguin>AB+</groupeSanguin>
+        <contactUrgence>
+            <nom>Cheikh</nom>
+            <relation>Frère</relation>
+            <telephone>77665544</telephone>
+        </contactUrgence>
+        <allergies>
+            <allergie>Penicilline</allergie>
+            <allergie>Latex</allergie>
+        </allergies>
+    </patient>
+
+    <patient numeroPatient="PAT-00000005">
+        <etatCivil>
+            <nom>Ba</nom>
+            <prenom>Oumar</prenom>
+            <dateNaissance>1988-07-09</dateNaissance>
+            <sexe>M</sexe>
+        </etatCivil>
+        <cni>5566778899</cni>
+        <groupeSanguin>A-</groupeSanguin>
+        <contactUrgence>
+            <nom>Fatoumata</nom>
+            <relation>Épouse</relation>
+            <telephone>77123456</telephone>
+        </contactUrgence>
+    </patient>
+</patients>

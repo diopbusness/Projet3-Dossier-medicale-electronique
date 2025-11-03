@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<consultations xmlns="http://hopital.com/soins">
+    <consultation idConsultation="CONS-20251028-0001">
+        <dateHeure>2025-10-28T09:30:00</dateHeure>
+        <numeroPatient>PAT-00000001</numeroPatient>
+        <matriculeMedecin>MED-00001</matriculeMedecin>
+        <motif>Fièvre</motif>
+        <symptomes>
+            <symptome>Fièvre</symptome>
+            <symptome>Toux</symptome>
+        </symptomes>
+        <diagnostic>Grippe</diagnostic>
+        <prescriptions>
+            <prescription>
+                <medicament>Paracetamol</medicament>
+                <dosage>500mg</dosage>
+                <posologie>2 fois par jour</posologie>
+                <duree>5</duree>
+            </prescription>
+        </prescriptions>
+    </consultation>
+
+    <consultation idConsultation="CONS-20251028-0002">
+        <dateHeure>2025-10-28T11:00:00</dateHeure>
+        <numeroPatient>PAT-00000002</numeroPatient>
+        <matriculeMedecin>MED-00002</matriculeMedecin>
+        <motif>Maux de tête</motif>
+        <symptomes>
+            <symptome>Céphalée</symptome>
+        </symptomes>
+        <diagnostic>Migraine</diagnostic>
+    </consultation>
+
+    <consultation idConsultation="CONS-20251028-0003">
+        <dateHeure>2025-10-28T14:15:00</dateHeure>
+        <numeroPatient>PAT-00000003</numeroPatient>
+        <matriculeMedecin>MED-00001</matriculeMedecin>
+        <motif>Essoufflement</motif>
+        <symptomes>
+            <symptome>Toux</symptome>
+            <symptome>Fatigue</symptome>
+        </symptomes>
+        <diagnostic>Asthme</diagnostic>
+        <prescriptions>
+            <prescription>
+                <medicament>Ventoline</medicament>
+                <dosage>2 bouffées</dosage>
+                <posologie>Au besoin</posologie>
+                <duree>30</duree>
+            </prescription>
+        </prescriptions>
+    </consultation>
+
+    <consultation idConsultation="CONS-20251028-0004">
+        <dateHeure>2025-10-28T16:00:00</dateHeure>
+        <numeroPatient>PAT-00000004</numeroPatient>
+        <matriculeMedecin>MED-00003</matriculeMedecin>
+        <motif>Douleur abdominale</motif>
+        <symptomes>
+            <symptome>Douleur</symptome>
+        </symptomes>
+        <diagnostic>Gastrite</diagnostic>
+    </consultation>
+</consultations>

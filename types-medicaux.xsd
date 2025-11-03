@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://hopital.com/types-medicaux"
+           xmlns="http://hopital.com/types-medicaux"
+           elementFormDefault="qualified">
+
+    <!-- Groupe sanguin -->
+    <xs:simpleType name="GroupeSanguinType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="A+"/>
+            <xs:enumeration value="A-"/>
+            <xs:enumeration value="B+"/>
+            <xs:enumeration value="B-"/>
+            <xs:enumeration value="AB+"/>
+            <xs:enumeration value="AB-"/>
+            <xs:enumeration value="O+"/>
+            <xs:enumeration value="O-"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Spécialités médicales -->
+    <xs:simpleType name="SpecialiteType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Généraliste"/>
+            <xs:enumeration value="Cardiologue"/>
+            <xs:enumeration value="Pédiatre"/>
+            <xs:enumeration value="Chirurgien"/>
+            <xs:enumeration value="Radiologue"/>
+            <xs:enumeration value="Infirmier"/>
+        </xs:restriction>
+    </xs:simpleType>
+</xs:schema>

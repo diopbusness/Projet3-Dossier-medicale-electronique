@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tm="http://hopital.com/types-medicaux"
+           targetNamespace="http://hopital.com/personnel"
+           xmlns="http://hopital.com/personnel"
+           elementFormDefault="qualified">
+
+    <xs:import namespace="http://hopital.com/types-medicaux" schemaLocation="types-medicaux.xsd"/>
+
+    <xs:element name="personnels">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="personnel" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nomComplet" type="xs:string"/>
+                            <xs:element name="specialite" type="tm:SpecialiteType" minOccurs="0"/>
+                            <xs:element name="service" type="xs:string"/>
+                            <xs:element name="telephone" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="matricule" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

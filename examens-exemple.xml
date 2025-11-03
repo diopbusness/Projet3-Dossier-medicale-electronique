@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<examens xmlns="http://hopital.com/soins">
+    <examen idExamen="EXAM-00000001">
+        <type>Analyse de sang</type>
+        <dateRealisation>2025-10-28</dateRealisation>
+        <numeroPatient>PAT-00000001</numeroPatient>
+        <resultats>Hémogramme normal</resultats>
+        <commentairesTechnicien>Aucun problème détecté</commentairesTechnicien>
+        <urgent>false</urgent>
+    </examen>
+
+    <examen idExamen="EXAM-00000002">
+        <type>Radiographie</type>
+        <dateRealisation>2025-10-28</dateRealisation>
+        <numeroPatient>PAT-00000002</numeroPatient>
+        <resultats>Pas de fracture</resultats>
+        <commentairesTechnicien>Clair</commentairesTechnicien>
+        <urgent>false</urgent>
+    </examen>
+
+    <examen idExamen="EXAM-00000003">
+        <type>IRM</type>
+        <dateRealisation>2025-10-28</dateRealisation>
+        <numeroPatient>PAT-00000003</numeroPatient>
+        <resultats>Petite inflammation pulmonaire</resultats>
+        <commentairesTechnicien>Besoin suivi</commentairesTechnicien>
+        <urgent>true</urgent>
+    </examen>
+</examens>
